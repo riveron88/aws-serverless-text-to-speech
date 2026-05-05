@@ -1,0 +1,36 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PermitirLecturaBucketOrigen",
+            "Effect": "Allow",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::<TU_BUCKET_ORIGEN_AQUI>/*"
+        },
+        {
+            "Sid": "PermitirEscrituraBucketDestino",
+            "Effect": "Allow",
+            "Action": "s3:PutObject",
+            "Resource": "arn:aws:s3:::<TU_BUCKET_DESTINO_AQUI>/*"
+        },
+        {
+            "Sid": "PermitirServiciosIA",
+            "Effect": "Allow",
+            "Action": [
+                "polly:SynthesizeSpeech",
+                "comprehend:DetectDominantLanguage"
+            ],
+            "Resource": "*"
+        },
+        {
+            "Sid": "PermitirLogsCloudWatch",
+            "Effect": "Allow",
+            "Action": [
+                "logs:CreateLogGroup",
+                "logs:CreateLogStream",
+                "logs:PutLogEvents"
+            ],
+            "Resource": "arn:aws:logs:*:*:*"
+        }
+    ]
+}

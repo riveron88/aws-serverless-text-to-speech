@@ -1,0 +1,14 @@
+{
+  "source": ["aws.s3"],
+  "detail-type": ["Object Created"],
+  "detail": {
+    "bucket": {
+      "name": ["<TU_BUCKET_ORIGEN_AQUI>"]
+    },
+    "object": {
+      "key": [{
+        "suffix": ".txt"
+      }]
+    }
+  }
+}
